@@ -7,36 +7,38 @@
 <meta name="description" content="Knowledge formats and representations: why structure matters for retrieval, agents, and open standards, and how format choices shape what systems can do with knowledge.">
 <link rel="canonical" href="https://knowledgesidekick.com/knowledge-formats.html">
 <meta property="og:title" content="Knowledge Formats — Knowledge Sidekick">
-<meta property="og:description" content="Why structure matters for retrieval, agents, and open standards: how format choices shape what systems can do with knowledge.">
+<meta property="og:description" content="Knowledge formats and representations: why structure matters for retrieval, agents, and open standards, and how format choices shape what systems can do with knowledge.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://knowledgesidekick.com/knowledge-formats.html">
 <meta property="og:image" content="https://knowledgesidekick.com/favicon.svg">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Knowledge Formats — Knowledge Sidekick">
-<meta name="twitter:description" content="Why structure matters for retrieval, agents, and open standards: how format choices shape what systems can do with knowledge.">
-<link rel="icon" href="favicon.svg">
-<link rel="stylesheet" href="style.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script>try{if(localStorage.getItem('ks-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Knowledge Formats \u2014 Knowledge Sidekick", "description": "Knowledge formats and representations: why structure matters for retrieval, agents, and open standards, and how format choices shape what systems can do with knowledge.", "url": "https://knowledgesidekick.com/knowledge-formats.html", "isPartOf": {"@type": "WebSite", "url": "https://knowledgesidekick.com/"}}</script>
 </head>
-<body class="page-knowledge">
+<body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="site-bar">
-    <a class="brand" href="/" aria-label="Knowledge Sidekick home">
-      <svg class="ks-badge" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 54 54" role="img" aria-label="Knowledge Sidekick" width="40" height="40"><rect x="1" y="1" width="52" height="52" rx="11" fill="currentColor"/><text x="27" y="34" text-anchor="middle" dominant-baseline="central" font-size="26" font-weight="700" fill="#ffffff" letter-spacing="-1.5">KS</text></svg>
-      <span class="brand-text"><b>Knowledge Sidekick</b><span>Knowledge Engineering for the AI-Native Company</span></span>
-      <span class="chip">.com</span>
-    </a>
-    <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Main menu">Menu</button>
-    <div class="nav-wrap" id="site-nav" aria-label="Primary"></div>
+<header class="site">
+  <div class="bar">
+    <a class="brand" href="/"><svg class="ks-mark" viewBox="0 0 54 54" role="img" aria-label="Knowledge Sidekick"><rect x="1" y="1" width="52" height="52" rx="11" fill="#2563eb"/><text x="27" y="34" text-anchor="middle" dominant-baseline="central" font-family="Inter, sans-serif" font-size="26" font-weight="700" fill="#ffffff" letter-spacing="-1.5">KS</text></svg>Knowledge Sidekick</a>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a href="/">Home</a><div class="nav-item"><button class="nav-drop" aria-expanded="false" aria-haspopup="true">Topics<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><div class="drop"><div><h4>The company</h4><a href="/topics/ai-native/">AI-Native Organization<span>People, process, product, software, tools</span></a><a href="/topics/platform-engineering/">Platform engineering<span>Scope, ownership, catalogue</span></a><a href="/topics/sovereign-ai/">Sovereign AI<span>Jurisdiction and exit paths</span></a><a href="/topics/security/">Security and resilience<span>Attack surface, post-quantum</span></a><a href="/topics/regulation/">Regulation and readiness<span>DPDP, the AI Act, drafts</span></a><a href="/topics/knowledge/">Knowledge and data<span>From data to knowledge</span></a></div><div><h4>Reference</h4><a href="/topics/agents/">Agents and models<span>LLMs, MCP, tool use</span></a><a href="/topics/personal-assistants/">Personal assistants<span>Memory and privacy</span></a><a href="/topics/">All topics<span>The full index</span></a></div></div></div><a href="/radar/">Radar</a><a href="/conferences/">Conferences</a><a href="/solutions.html">Solutions</a><a href="/engagements.html">Engagements</a><a href="/about.html">About</a><a href="/contact.html">Contact</a>
+    </nav>
+    <div class="right">
+      <button class="icon-btn theme-toggle" id="theme-toggle" aria-label="Switch to dark theme" aria-pressed="false">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+      </button>
+      <button class="menu-btn" id="menu-btn" aria-expanded="false">Menu</button>
+    </div>
   </div>
 </header>
-<div class="tagband"><div class="wk">Knowledge Engineering for the AI-Native Company</div></div>
-
-
-<main id="main" class="wrap">
-<article class="article">
-  <h1>Knowledge Formats and Representation</h1>
-  <p>Knowledge is not only a body of content. It is also a set of choices about how that content is represented: what is a fact, what is a procedure, what is a preference, what links to what, what is current, what is owned, and what is meant to be kept separate. The format and representation you choose determine how much of the knowledge is usable later, especially by retrieval systems and agents.</p>
+<main id="main">
+<section class="page-hero"><div class="wrap"><h1>Knowledge Formats and Representation</h1><p class="lede">Knowledge is not only a body of content. It is also a set of choices about how that content is represented: what is a fact, what is a procedure, what is a preference, what links to what, what is current, what is owned, and what is meant to be kept separate. The format and representation you choose determine how much of the knowledge is usable later, especially by retrieval systems and agents.</p></div></section>
+<div class="section"><div class="wrap"><div class="legacy article"><article class="article">
+  
+  
   <p>A flat document can hold the same facts as a structured representation, but it will not behave the same way. The difference is not cosmetic. Format affects what can be retrieved reliably, what can be updated cleanly, what can be shared across systems, and what can be deprecated without dragging unrelated content down with it.</p>
 
   <h2 id="why-format-matters">Why format matters</h2>
@@ -73,19 +75,10 @@
 
   <section class="faq-section" aria-labelledby="faq-heading">
   <h2 id="faq-heading">Frequently asked questions</h2>
-  <div class="faq" role="region">
-    <div class="q" role="button" tabindex="0" aria-expanded="false"><span>What is a knowledge format, in plain terms?</span><button class="open" aria-label="Toggle answer">+</button></div>
-    <div class="a"><p>It is the way knowledge is represented so it can be used later. That includes structure, metadata, linking, and granularity, not just the file type it is stored in. The format determines how easily knowledge can be retrieved, updated, shared, and retired.</p></div>
-
-    <div class="q" role="button" tabindex="0" aria-expanded="false"><span>Why not just keep everything as documents?</span><button class="open" aria-label="Toggle answer">+</button></div>
-    <div class="a"><p>Documents can hold knowledge, but they make it harder to keep current, to scope, to link, and to retrieve precisely. Structured representation is often better for facts, procedures, relationships, and anything that needs to be maintained or acted on over time.</p></div>
-
-    <div class="q" role="button" tabindex="0" aria-expanded="false"><span>What is the connection between format and extraction?</span><button class="open" aria-label="Toggle answer">+</button></div>
-    <div class="a"><p>Extraction depends on representation. If knowledge is chunked, linked, and marked up well, retrieval can be more precise and cheaper. If it is loose or poorly structured, extraction has to do more work and often still misses what matters. Representation is the upstream condition extraction relies on.</p></div>
-
-    <div class="q" role="button" tabindex="0" aria-expanded="false"><span>Do open formats really matter?</span><button class="open" aria-label="Toggle answer">+</button></div>
-    <div class="a"><p>They matter when knowledge is meant to last, be shared, or be maintained across tools. Open representations make knowledge less fragile and less tied to one vendor's ecosystem. The argument is not that every artifact must be a formal standard, but that longevity and interoperability should influence format choice.</p></div>
-  </div>
+  <details class="fq"><summary>What is a knowledge format, in plain terms?</summary><div class="a"><p>It is the way knowledge is represented so it can be used later. That includes structure, metadata, linking, and granularity, not just the file type it is stored in. The format determines how easily knowledge can be retrieved, updated, shared, and retired.</p></div></details>
+<details class="fq"><summary>Why not just keep everything as documents?</summary><div class="a"><p>Documents can hold knowledge, but they make it harder to keep current, to scope, to link, and to retrieve precisely. Structured representation is often better for facts, procedures, relationships, and anything that needs to be maintained or acted on over time.</p></div></details>
+<details class="fq"><summary>What is the connection between format and extraction?</summary><div class="a"><p>Extraction depends on representation. If knowledge is chunked, linked, and marked up well, retrieval can be more precise and cheaper. If it is loose or poorly structured, extraction has to do more work and often still misses what matters. Representation is the upstream condition extraction relies on.</p></div></details>
+<details class="fq"><summary>Do open formats really matter?</summary><div class="a"><p>They matter when knowledge is meant to last, be shared, or be maintained across tools. Open representations make knowledge less fragile and less tied to one vendor's ecosystem. The argument is not that every artifact must be a formal standard, but that longevity and interoperability should influence format choice.</p></div></details>
 </section>
 
 <div class="faq-json-ld" style="display:none">
@@ -129,15 +122,19 @@
     <a href="context-engineering.html">Context Engineering</a>
   </div>
 </nav>
-<div class="wrap"><p class="src-line">Page updated <time datetime="2026-09-25">25 Sep 2026</time>.</p></div>
+<p class="src-line">Page updated <time datetime="2026-09-25">25 Sep 2026</time>.</p></div></div></div>
 </main>
-
-<footer class="site-footer">
+<footer class="footer">
   <div class="wrap">
-    <div>Knowledge Sidekick — Knowledge Engineering for the AI-Native Company.</div>
-    <div class="reach-links"><a href="https://knowledgesidekick.org">Org (open source &amp; open standards)</a> · <a href="https://meetup.com/darling-meetup">Community</a> · <a href="contact.html">Contact</a></div>
+    <div class="f-grid">
+      <div><a class="brand" href="/"><svg class="ks-mark" viewBox="0 0 54 54" role="img" aria-label="Knowledge Sidekick"><rect x="1" y="1" width="52" height="52" rx="11" fill="#2563eb"/><text x="27" y="34" text-anchor="middle" dominant-baseline="central" font-family="Inter, sans-serif" font-size="26" font-weight="700" fill="#ffffff" letter-spacing="-1.5">KS</text></svg>Knowledge Sidekick</a><p class="f-note">An independent practice on the knowledge, process and tooling that AI-native companies run on.</p></div>
+      <div><h4>Topics</h4><a href="/topics/ai-native/">AI-Native Organization</a><a href="/radar/">Regulation radar</a><a href="/conferences/">Conferences</a><a href="/topics/">All topics</a></div>
+      <div><h4>Practice</h4><a href="/solutions.html">Solutions</a><a href="/engagements.html">Engagements</a><a href="/about.html">About</a><a href="/contact.html">Contact</a></div>
+      <div><h4>Research</h4><a href="https://knowledgesidekick.org">knowledgesidekick.org</a><a href="https://knowledgesidekick.org/research.html">Research</a><a href="https://knowledgesidekick.org/standards.html">Standards</a><a href="https://knowledgesidekick.org/adoption.html">Adoption</a></div>
+    </div>
+    <div class="f-bottom"><span>© 2026 Knowledge Sidekick</span><span>Independent · Bengaluru, India</span></div>
   </div>
 </footer>
-<script src="nav.js"></script>
+<script src="/assets/js/site.js"></script>
 </body>
 </html>
