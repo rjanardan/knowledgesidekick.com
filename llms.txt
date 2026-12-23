@@ -1,32 +1,46 @@
 # knowledgesidekick.com
 
-Business and technical education on why knowledge is the missing layer in Agentic AI
-and AI agents, and what disciplined knowledge representation, management, context
-engineering, grounding, and encoding look like in practice.
+Business-facing writing for leaders of AI-native companies. Topics on people, process,
+product, software engineering and tools; a regulation radar that labels each law by its
+real legal status; conference reviews that compare what vendors announced with what shipped.
+Research, standards and reference material live at https://knowledgesidekick.org.
 
-## Sections
+## Start
 
-- Why Knowledge for Agentic AI — why knowledge matters for agents; the business and
-  technical case. https://knowledgesidekick.com/why-knowledge.html
-- Knowledge in Enterprise Context — collection and freshness challenges at
-  organizational scale. https://knowledgesidekick.com/enterprise.html
-- Knowledge in Personal Assistant Context — privacy, control, DPDP (India), GDPR (EU),
-  and the personal-knowledge problem. https://knowledgesidekick.com/personal-assistant.html
-- Context Engineering — context windows as a knowledge-delivery problem; patterns.
-  https://knowledgesidekick.com/context-engineering.html
-- Token Savings & Grounding — where token cost comes from; grounding claims in knowledge.
-  https://knowledgesidekick.com/token-savings.html
-- Home — the front door and table of contents. https://knowledgesidekick.com/
-- Contact — email and links. https://knowledgesidekick.com/contact.html
+- Home: https://knowledgesidekick.com/
+- All topics: https://knowledgesidekick.com/topics/
+- Regulation radar: https://knowledgesidekick.com/radar/
+- Conferences: https://knowledgesidekick.com/conferences/
 
-## About
+## AI-Native Organization
 
-Author: Janardan Revuru. Background relevant to this topic: M.Tech in Data Science
-(BITS Pilani, 2024); PhD in progress on multi-agent communication (expected around 2028);
-three patents; AI Centre of Excellence built and scaled from zero to roughly 50 engineers
-and 15 models; organizer of the Bengaluru JavaScript Meetup.
+Five layers, 23 articles: people, process, product, software engineering and tools.
+https://knowledgesidekick.com/topics/ai-native/
 
-Full engineering portfolio: https://janalogy.com
+- Building the AI-native organization (01, Process): https://knowledgesidekick.com/topics/ai-native/process/building-the-ai-native-organization.html
+
+## Other topics
+
+- Platform engineering: https://knowledgesidekick.com/topics/platform-engineering/
+- Sovereign AI: https://knowledgesidekick.com/topics/sovereign-ai/
+- Security and resilience: https://knowledgesidekick.com/topics/security/
+- Regulation and readiness: https://knowledgesidekick.com/topics/regulation/
+- Knowledge and data: https://knowledgesidekick.com/topics/knowledge/
+- Agents and models (reference): https://knowledgesidekick.com/topics/agents/
+- Personal assistants (reference): https://knowledgesidekick.com/topics/personal-assistants/
+
+## Practice
+
+- Solutions: https://knowledgesidekick.com/solutions.html
+- Engagements: https://knowledgesidekick.com/engagements.html
+- About: https://knowledgesidekick.com/about.html
+- Contact: https://knowledgesidekick.com/contact.html
+
+## Author
+
+Janardan Revuru. Engineering leadership in enterprise software; Master of Technology in
+Data Science (BITS Pilani, 2024); doctorate in progress on agent-to-agent communication;
+three patents. Portfolio: https://janalogy.com
 
 ## Contact
 
