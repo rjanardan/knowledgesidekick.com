@@ -383,7 +383,9 @@ figcaption{font-size:13px;line-height:1.5;color:var(--muted);margin-top:10px;max
 .ladder i::after{content:"\2192";margin:0 6px;color:var(--line-2)}
 .ladder i:last-child::after{content:"";margin:0}
 .ladder i.done{color:var(--ink-2)}
-.ladder i.on{color:var(--ink);font-weight:600;background:var(--info-bg);border:1px solid var(--info-line);border-radius:6px;padding:3px 6px}
+.ladder i.on{color:var(--ink);font-weight:600;background:var(--info-bg);border:1px solid var(--info-line);border-radius:6px;padding:3px 7px}
+.ladder i.on::after{content:"";margin:0}
+.ladder i.on + i::before{content:"\2192";margin:0 6px;color:var(--line-2)}
 .ladder-note{display:block;font-family:var(--sans);font-size:10.5px;color:var(--muted);margin-top:6px}
 
 /* Lifecycle step range on hover */
