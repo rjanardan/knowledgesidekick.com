@@ -376,8 +376,8 @@ figcaption{font-size:13px;line-height:1.5;color:var(--muted);margin-top:10px;max
 
 
 /* Status chip ladder (Radar) */
-.chip-wrap{position:relative;display:inline-block}
-.ladder{display:none;position:absolute;left:0;bottom:calc(100% + 10px);z-index:40;background:var(--panel);border:1px solid var(--line-2);box-shadow:var(--shadow);border-radius:12px;padding:9px 11px;white-space:nowrap;font-family:var(--mono);font-size:10px;letter-spacing:.03em;align-items:center}
+.chip-wrap{position:relative;display:inline-block;cursor:help}
+.ladder{display:none;position:absolute;left:0;bottom:calc(100% + 10px);z-index:40;background:var(--panel);border:1px solid var(--line-2);box-shadow:var(--shadow);border-radius:12px;padding:9px 11px;white-space:nowrap;font-family:var(--mono);font-size:10px;letter-spacing:.03em;align-items:center;flex-wrap:wrap;width:max-content;max-width:min(440px,86vw)}
 .chip-wrap:hover .ladder,.chip-wrap:focus .ladder,.chip-wrap:focus-within .ladder{display:flex}
 .ladder i{display:inline-flex;align-items:center;font-style:normal;color:var(--muted)}
 .ladder i::after{content:"\2192";margin:0 6px;color:var(--line-2)}
@@ -386,7 +386,7 @@ figcaption{font-size:13px;line-height:1.5;color:var(--muted);margin-top:10px;max
 .ladder i.on{color:var(--ink);font-weight:600;background:var(--info-bg);border:1px solid var(--info-line);border-radius:6px;padding:3px 7px}
 .ladder i.on::after{content:"";margin:0}
 .ladder i.on + i::before{content:"\2192";margin:0 6px;color:var(--line-2)}
-.ladder-note{display:block;font-family:var(--sans);font-size:10.5px;color:var(--muted);margin-top:6px}
+.ladder-note{display:block;flex-basis:100%;font-family:var(--sans);font-size:10.5px;font-style:normal;color:var(--muted);margin-top:7px;white-space:normal;text-transform:none;letter-spacing:0}
 
 /* Lifecycle step range on hover */
 .steps:hover .step{opacity:.55}
