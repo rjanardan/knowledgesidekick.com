@@ -272,7 +272,7 @@ h2{font-weight:600;font-size:clamp(30px,4vw,50px);line-height:1.06;letter-spacin
 .crumbs span{color:var(--line-2);margin:0 8px}
 
 /* Chips */
-.chip{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:10.5px;letter-spacing:.04em;padding:4px 9px;border-radius:999px;border:1px solid var(--line-2);color:var(--ink-2);background:var(--surface-1);white-space:nowrap}
+.chip{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:10.5px;letter-spacing:.04em;text-transform:uppercase;padding:4px 9px;border-radius:999px;border:1px solid var(--line-2);color:var(--ink-2);background:var(--surface-1);white-space:nowrap}
 .chip.ok{color:var(--ok-ink);border-color:var(--ok-line);background:var(--ok-bg)}
 .chip.info{color:var(--info-ink);border-color:var(--info-line);background:var(--info-bg)}
 .chip.warn{color:var(--warn-ink);border-color:var(--warn-line);background:var(--warn-bg)}
@@ -371,6 +371,27 @@ figcaption{font-size:13px;line-height:1.5;color:var(--muted);margin-top:10px;max
 .hub-block{margin-top:40px}
 .hub-block h2{font-size:clamp(22px,2.6vw,28px);margin:0 0 4px}
 .hub-block .note{color:var(--muted);font-size:13.5px;margin:0 0 14px}
+
+
+/* Status chip ladder (Radar) */
+.chip-wrap{position:relative;display:inline-block}
+.ladder{display:none;position:absolute;left:0;bottom:calc(100% + 10px);z-index:40;background:var(--panel);border:1px solid var(--line-2);box-shadow:var(--shadow);border-radius:12px;padding:9px 11px;white-space:nowrap;font-family:var(--mono);font-size:10px;letter-spacing:.03em;align-items:center}
+.chip-wrap:hover .ladder,.chip-wrap:focus .ladder,.chip-wrap:focus-within .ladder{display:flex}
+.ladder i{display:inline-flex;align-items:center;font-style:normal;color:var(--muted)}
+.ladder i::after{content:"\2192";margin:0 6px;color:var(--line-2)}
+.ladder i:last-child::after{content:"";margin:0}
+.ladder i.done{color:var(--ink-2)}
+.ladder i.on{color:var(--ink);font-weight:600;background:var(--info-bg);border:1px solid var(--info-line);border-radius:6px;padding:3px 6px}
+.ladder-note{display:block;font-family:var(--sans);font-size:10.5px;color:var(--muted);margin-top:6px}
+
+/* Lifecycle step range on hover */
+.steps:hover .step{opacity:.55}
+.steps:has(.step:nth-child(1):hover) .step:nth-child(-n+1),
+.steps:has(.step:nth-child(2):hover) .step:nth-child(-n+2),
+.steps:has(.step:nth-child(3):hover) .step:nth-child(-n+3),
+.steps:has(.step:nth-child(4):hover) .step:nth-child(-n+4),
+.steps:has(.step:nth-child(5):hover) .step:nth-child(-n+5){opacity:1;border-color:var(--cyan);background:var(--surface-2)}
+.step{transition:opacity .18s,border-color .18s,background .18s}
 
 /* Print: articles are meant to be read on paper too */
 @media print{
